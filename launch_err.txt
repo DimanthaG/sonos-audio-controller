@@ -1,0 +1,4 @@
+12:17:34 [soco.discovery      ] WARNING: Can't make a discovery socket for 10.198.75.60: OSError: [WinError 10049] The requested address is not valid in its context
+12:17:35 [app.sonos_manager   ] INFO: Discovered 1 Sonos speaker(s): ['Bedroom']
+12:17:35 [app.tray            ] INFO: Auto-selected speaker: Bedroom
+12:18:20 [app.sonos_manager   ] WARNING: pause() failed: UPnP Error 701 received: Transition not available from 192.168.1.171
